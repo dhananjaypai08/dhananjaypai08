@@ -6,7 +6,7 @@
 
 I like to build cool struff around AI Agents, Zero knowledge proofs, Decentralized Finance and Games.
 
-Active open source contributor to YC-backed gauge-sh/tach, Katana Network, Secret Network's Python SDK, and Vector-Chain's blockchain for digital game licensing.
+Active open source contributor to YC-backed gauge-sh/tach, Miden, Katana Network, Secret Network's Python SDK, and Vector-Chain's blockchain for digital game licensing.
 
 ## Stats
 
