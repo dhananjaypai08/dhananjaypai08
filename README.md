@@ -33,6 +33,7 @@ Active open source contributor to YC-backed gauge-sh/tach, Miden, Katana Network
 
 ### Blockchains
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-1A1F36?style=flat-square&logo=solana&logoColor=white)
 ![Cosmos](https://img.shields.io/badge/Cosmos-1A1F36?style=flat-square&logo=cosmos&logoColor=white)
 
 ## Focus
@@ -47,6 +48,6 @@ Currently working on:
 
 *I love connecting with different people, so if you want to say hi, I'll be happy to connect!*
 
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://x.com/dhananj10181396)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://x.com/dhananjaypai08)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhananjaypai08)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/dhananjaypai08)
